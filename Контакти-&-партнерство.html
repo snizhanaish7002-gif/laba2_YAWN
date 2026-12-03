@@ -7,102 +7,204 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header>
-        <a href="Головна.html">
-            <img src="images/logo.gitkeep" alt="Логотип студентської організації YAWN">
+    <div class="header-container">
+
+        <a href="Головна.html" class="brand-link">
+            <span class="brand-text">
+                <span class="brand-title">YAWN</span>
+                <span class="brand-subtitle">Young Academics Without Naps</span>
+            </span>
         </a>
-        <p><strong>YAWN</strong> — Young Academics Without Naps</p>
 
         <nav aria-label="Основна навігація">
             <ul>
                 <li><a href="Головна.html">Головна</a></li>
                 <li><a href="Події.html">Події</a></li>
-                <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
-                <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
-                <li><a href="Приєднатися.html">Приєднатися</a></li>
+                <li><a href="Q&A.html">Питання та відповіді</a></li>
+                <li><a href="Контакти-і-партнерство.html">Контакти та партнерство</a></li>
+                <li><a href="Приєднатися.html" class="nav-cta">Приєднатися</a></li>
             </ul>
         </nav>
+
+    </div>
     </header>
 
     <main>
-        <section>
+        <section class="hero">
             <h1>Контакти та партнерство</h1>
             <p>Зв'яжіться з командою YAWN для співпраці, організації спільних заходів або інформаційної підтримки.</p>
         </section>
 
-        <section>
-            <h2>Контактна інформація</h2>
-            <ul>
-                <li>Електронна пошта: <a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a></li>
-                <li>Telegram канал: <a href="https://t.me" target="_blank" rel="noopener noreferrer">t.me/yawn_hub</a></li>
-                <li>Instagram спільноти: <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">instagram.com/yawn_hub</a></li>
-                <li>Локація хабу: м. Київ, студентський коворкінг</li>
-            </ul>
+        <section class="section-on-lavender">
+            <div class="container">
+                <h2>Контактна інформація</h2>
+                <div class="card-mist">
+                    <ul>
+                        <li>
+                            Електронна пошта:
+                            <a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a>
+                        </li>
+                        <li>
+                            Telegram канал:
+                            <a href="https://t.me/yawn_hub" target="_blank" rel="noopener noreferrer">
+                                t.me/yawn_hub
+                            </a>
+                        </li>
+                        <li>
+                            Instagram спільноти:
+                            <a href="https://instagram.com/yawn_hub" target="_blank" rel="noopener noreferrer">
+                                instagram.com/yawn_hub
+                            </a>
+                        </li>
+                        <li>Локація хабу: м. Київ, студентський коворкінг</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Формати партнерства</h2>
-
-            <article>
-                <h3>Організація спільних подій</h3>
-                <p>Проведення воркшопів, лекцій, хакатонів та кар'єрних зустрічей за участю експертів вашої компанії.</p>
-            </article>
-
-            <article>
-                <h3>Менторська та ресурсна підтримка</h3>
-                <p>Надання менторів для студентських команд, призів для учасників або грантової підтримки проєктів.</p>
-            </article>
-
-            <article>
-                <h3>Інформаційне партнерство</h3>
-                <p>Взаємне висвітлення анонсів, стажувань та освітніх можливостей для студентської аудиторії.</p>
-            </article>
+       <section class="section-on-mist">
+            <div class="container">
+                <h2>Формати партнерства</h2>
+                <div class="grid-2">
+        
+                    <article class="card-lavender">
+                        <h3>Організація спільних подій</h3>
+                        <p>
+                            Проведення воркшопів, лекцій, хакатонів та кар'єрних
+                            зустрічей за участю експертів вашої компанії.
+                        </p>
+                    </article>
+        
+                    <article class="card-lavender">
+                        <h3>Менторська та ресурсна підтримка</h3>
+                        <p>
+                            Надання менторів для студентських команд, призів
+                            для учасників або грантової підтримки проєктів.
+                        </p>
+                    </article>
+        
+                    <article class="card-lavender">
+                        <h3>Інформаційне партнерство</h3>
+                        <p>
+                            Взаємне висвітлення анонсів, стажувань та освітніх
+                            можливостей для студентської аудиторії.
+                        </p>
+                    </article>
+        
+                </div>
+            </div>
         </section>
 
-        <section id="partner-form">
-            <h2>Запропонувати партнерство</h2>
-            <form action="#" method="post">
-                <label for="org-name">Назва компанії або організації</label>
-                <input type="text" id="org-name" name="org_name" required>
-
-                <label for="contact-person">Контактна особа</label>
-                <input type="text" id="contact-person" name="contact_person" required>
-
-                <label for="partner-email">Електронна пошта</label>
-                <input type="email" id="partner-email" name="partner_email" required>
-
-                <label for="format">Формат співпраці</label>
-                <select id="format" name="format">
-                    <option value="events">Спільні події та воркшопи</option>
-                    <option value="mentorship">Менторство та призи</option>
-                    <option value="media">Інформаційне партнерство</option>
-                    <option value="other">Інше</option>
-                </select>
-
-                <label for="message">Короткий опис пропозиції</label>
-                <textarea id="message" name="message" rows="4" required></textarea>
-
-                <button type="submit">Надіслати пропозицію</button>
-            </form>
+        <section class="section-on-lavender" id="partner-form">
+            <div class="container">
+                <h2>Запропонувати партнерство</h2>
+                <div class="card-mist">
+                    <form action="#" method="post">
+        
+                        <label for="org-name">Назва компанії або організації</label>
+                        <input
+                            type="text"
+                            id="org-name"
+                            name="org_name"
+                            placeholder="Введіть назву організації"
+                            required
+                            minlength="2"
+                            maxlength="100"
+                        >
+        
+                        <label for="contact-person">Контактна особа</label>
+                        <input
+                            type="text"
+                            id="contact-person"
+                            name="contact_person"
+                            placeholder="Ваше ім'я та прізвище"
+                            required
+                            minlength="2"
+                            maxlength="100"
+                        >
+        
+                        <label for="partner-email">Електронна пошта</label>
+                        <input
+                            type="email"
+                            id="partner-email"
+                            name="partner_email"
+                            placeholder="example@email.com"
+                            required
+                        >
+        
+                        <label for="format">Формат співпраці</label>
+                        <select id="format" name="format" required>
+                            <option value="" disabled selected>Оберіть формат співпраці</option>
+                            <option value="events">Спільні події та воркшопи</option>
+                            <option value="mentorship">Менторство та призи</option>
+                            <option value="media">Інформаційне партнерство</option>
+                            <option value="other">Інше</option>
+                        </select>
+        
+                        <label for="message">Короткий опис пропозиції</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Опишіть вашу пропозицію..."
+                            required
+                            minlength="10"
+                            maxlength="1000"
+                        ></textarea>
+        
+                        <button type="submit" class="btn btn-purple">
+                            Надіслати пропозицію
+                        </button>
+                    </form>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>YAWN — Young Academics Without Naps</p>
-        <ul>
-            <li><a href="Головна.html">Головна</a></li>
-            <li><a href="Події.html">Події</a></li>
-            <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
-            <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
-            <li><a href="Приєднатися.html">Приєднатися</a></li>
-            <li><a href="Контакти-&-партнерство.html#partner-form">Запропонувати партнерство</a></li>
-            <li><a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a></li>
-            <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-        </ul>
-        <p>© 2026 YAWN (Young Academics Without Naps).</p>
+        <div class="footer-container">
+    
+            <div class="footer-col">
+                <h3>YAWN</h3>
+                <p>Young Academics Without Naps</p>
+                <p>Студентський хаб самореалізації та розвитку.</p>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Навігація</h3>
+                <ul>
+                    <li><a href="Головна.html">Головна</a></li>
+                    <li><a href="Події.html">Події</a></li>
+                    <li><a href="Q&A.html">Питання та відповіді</a></li>
+                    <li><a href="Контакти-і-партнерство.html">Контакти та партнерство</a></li>
+                    <li><a href="Приєднатися.html">Приєднатися</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Контакти</h3>
+                <ul>
+                    <li><a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a></li>
+                    <li>
+                        <a href="https://t.me/yawn_hub" target="_blank" rel="noopener noreferrer">
+                            Telegram
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/yawn_hub" target="_blank" rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </li>
+                    <li><a href="#partner-form">Запропонувати партнерство</a></li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2026 YAWN (Young Academics Without Naps).</p>
+        </div>
+    
     </footer>
-
 </body>
 </html>
