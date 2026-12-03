@@ -7,12 +7,15 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header>
-        <a href="Головна.html">
-            <img src="images/logo.gitkeep" alt="Логотип студентської організації YAWN">
+    <div class="header-container">
+        <a href="Головна.html" class="brand-link">
+            <img src="images/logo.gitkeep" alt="Логотип студентської організації YAWN" class="brand-logo">
+            <span class="brand-text">
+                <span class="brand-title">YAWN</span>
+                <span class="brand-subtitle">Young Academics Without Naps</span>
+            </span>
         </a>
-        <p><strong>YAWN</strong> — Young Academics Without Naps</p>
 
         <nav aria-label="Основна навігація">
             <ul>
@@ -20,83 +23,154 @@
                 <li><a href="Події.html">Події</a></li>
                 <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
                 <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
-                <li><a href="Приєднатися.html">Приєднатися</a></li>
+                <li><a href="Приєднатися.html" class="nav-cta">Приєднатися</a></li>
             </ul>
         </nav>
+    </div>
     </header>
-
+    
     <main>
-        <section>
+        <section class="hero">
             <h1>Приєднатися до команди YAWN</h1>
             <p>Стань частиною студентської спільноти, здобувай практичний досвід у проєктах та розвивай свої навички разом із однодумцями.</p>
         </section>
 
-        <section>
-            <h2>Кого ми шукаємо</h2>
-            <ul>
-                <li><strong>Event Management:</strong> координаторів подій, модераторів та організаторів воркшопів.</li>
-                <li><strong>PR, Media & Design:</strong> дизайнерів, копірайтерів, SMM-менеджерів та фотографів.</li>
-                <li><strong>Partnership & Fundraising:</strong> комунікаторів для співпраці з компаніями та партнерами.</li>
-                <li><strong>IT & Digital Solutions:</strong> веброзробників, тестувальників та розробників чат-ботів.</li>
-            </ul>
+        <section class="section-on-lavender">
+            <div class="container">
+                <h2>Кого ми шукаємо</h2>
+        
+                <div class="grid-2">
+                    <article class="card-mist">
+                        <h3>Event Management</h3>
+                        <p>Координатори подій, модератори та організатори воркшопів.</p>
+                    </article>
+        
+                    <article class="card-mist">
+                        <h3>PR, Media & Design</h3>
+                        <p>Дизайнери, копірайтери, SMM-менеджери та фотографи.</p>
+                    </article>
+        
+                    <article class="card-mist">
+                        <h3>Partnership & Fundraising</h3>
+                        <p>Комунікатори для співпраці з компаніями та партнерами.</p>
+                    </article>
+        
+                    <article class="card-mist">
+                        <h3>IT & Digital Solutions</h3>
+                        <p>Веброзробники, тестувальники та розробники чат-ботів.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section>
-            <h2>Етапи відбору</h2>
-            <ol>
-                <li>Заповнення онлайн-анкети на цій сторінці.</li>
-                <li>Коротка онлайн-зустріч знайомство з лідером обраного напряму.</li>
-                <li>Виконання невеликого тестового завдання (залежно від напряму).</li>
-                <li>Онбординг та долучення до першого проєкту команди.</li>
-            </ol>
+        <section class="section-on-mist">
+            <div class="container">
+                <h2>Етапи відбору</h2>
+        
+                <div class="grid-2">
+                    <article class="card-lavender">
+                        <h3>01. Онлайн-анкета</h3>
+                        <p>Заповнення онлайн-анкети на цій сторінці.</p>
+                    </article>
+        
+                    <article class="card-lavender">
+                        <h3>02. Знайомство</h3>
+                        <p>Коротка онлайн-зустріч із лідером обраного напряму.</p>
+                    </article>
+        
+                    <article class="card-lavender">
+                        <h3>03. Тестове завдання</h3>
+                        <p>Виконання невеликого тестового завдання залежно від напряму.</p>
+                    </article>
+        
+                    <article class="card-lavender">
+                        <h3>04. Онбординг</h3>
+                        <p>Знайомство з командою та долучення до першого проєкту.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="join-form">
-            <h2>Анкета кандидата</h2>
-            <form action="#" method="post">
-                <label for="candidate-name">Ім'я та прізвище</label>
-                <input type="text" id="candidate-name" name="candidate_name" required>
-
-                <label for="candidate-email">Електронна пошта</label>
-                <input type="email" id="candidate-email" name="candidate_email" required>
-
-                <label for="telegram">Нікнейм у Telegram</label>
-                <input type="text" id="telegram" name="telegram" placeholder="@username" required>
-
-                <label for="university">Університет, факультет та курс</label>
-                <input type="text" id="university" name="university" required>
-
-                <label for="department">Бажаний напрям у команді</label>
-                <select id="department" name="department">
-                    <option value="event">Event Management</option>
-                    <option value="media">PR, Media & Design</option>
-                    <option value="partnership">Partnership & Fundraising</option>
-                    <option value="it">IT & Digital Solutions</option>
-                </select>
-
-                <label for="motivation">Чому хочете приєднатися до YAWN?</label>
-                <textarea id="motivation" name="motivation" rows="4" required></textarea>
-
-                <button type="submit">Подати заявку</button>
-            </form>
+        <section class="section-on-lavender" id="join-form">
+            <div class="container">
+                <h2>Анкета кандидата</h2>
+        
+                <div class="card-mist">
+                    <form action="#" method="post">
+                        <label for="candidate-name">Ім'я та прізвище</label>
+                        <input type="text" id="candidate-name" name="candidate_name"
+                               placeholder="Введіть ім'я та прізвище"
+                               required minlength="2" maxlength="100">
+        
+                        <label for="candidate-email">Електронна пошта</label>
+                        <input type="email" id="candidate-email" name="candidate_email"
+                               placeholder="example@email.com" required>
+        
+                        <label for="telegram">Нікнейм у Telegram</label>
+                        <input type="text" id="telegram" name="telegram"
+                               placeholder="@username" required>
+        
+                        <label for="university">Університет, факультет та курс</label>
+                        <input type="text" id="university" name="university"
+                               placeholder="Наприклад: КПІ, ІПСА, 3 курс" required>
+        
+                        <label for="department">Бажаний напрям у команді</label>
+                        <select id="department" name="department" required>
+                            <option value="" disabled selected>Оберіть напрям</option>
+                            <option value="event">Event Management</option>
+                            <option value="media">PR, Media & Design</option>
+                            <option value="partnership">Partnership & Fundraising</option>
+                            <option value="it">IT & Digital Solutions</option>
+                        </select>
+        
+                        <label for="motivation">Чому хочете приєднатися до YAWN?</label>
+                        <textarea id="motivation" name="motivation" rows="4"
+                                  placeholder="Розкажіть про свою мотивацію..."
+                                  required minlength="10" maxlength="1500"></textarea>
+        
+                        <button type="submit" class="btn btn-purple">
+                            Подати заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>YAWN — Young Academics Without Naps</p>
-        <ul>
-            <li><a href="Головна.html">Головна</a></li>
-            <li><a href="Події.html">Події</a></li>
-            <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
-            <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
-            <li><a href="Приєднатися.html">Приєднатися</a></li>
-            <li><a href="Контакти-&-партнерство.html#partner-form">Запропонувати партнерство</a></li>
-            <li><a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a></li>
-            <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-        </ul>
-        <p>© 2026 YAWN (Young Academics Without Naps).</p>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>YAWN</h3>
+                <p>Young Academics Without Naps</p>
+                <p>Студентська організація для тих, хто прагне розвиватися.</p>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Навігація</h3>
+                <ul>
+                    <li><a href="Головна.html">Головна</a></li>
+                    <li><a href="Події.html">Події</a></li>
+                    <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
+                    <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
+                    <li><a href="Приєднатися.html">Приєднатися</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Приєднуйтесь</h3>
+                <ul>
+                    <li><a href="Приєднатися.html">Стати учасником</a></li>
+                    <li><a href="Контакти-і-партнерство.html#partner-form">Запропонувати партнерство</a></li>
+                    <li><a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a></li>
+                    <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+                    <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2026 YAWN. Усі права захищені.</p>
+        </div>
     </footer>
-
 </body>
 </html>
