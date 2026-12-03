@@ -165,7 +165,7 @@ nav a.active {
 /* --- Сітка статистики --- */
 .stats-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 1.25rem;
     margin-top: 1.5rem;
 }
@@ -274,10 +274,9 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .stats-grid {
-        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    }
-
+   .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
     .footer-container {
         grid-template-columns: 1fr;
     }
@@ -303,5 +302,9 @@ footer {
 
     .grid-2 {
         grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+    grid-template-columns: 1fr;
     }
 }
