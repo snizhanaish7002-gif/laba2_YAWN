@@ -218,6 +218,10 @@ footer {
         flex-wrap: wrap;
         justify-content: center;
     }
+
+    .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 768px) {
@@ -276,7 +280,8 @@ footer {
 
    .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-}
+    }
+    
     .footer-container {
         grid-template-columns: 1fr;
     }
