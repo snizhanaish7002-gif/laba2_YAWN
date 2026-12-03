@@ -146,6 +146,7 @@
     border-radius: 8px;
     padding: 1.5rem;
     text-align: center;
+    list-style: none;
 }
 
 .stat-number {
@@ -163,15 +164,21 @@
     color: var(--c-navy);
 }
 
-.stats-grid {
-    list-style: none;
-    padding-left: 0;
-}
-
 .stats-grid li {
     list-style-type: none;
 }
 
+.stats-grid,
+.activity-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+/* --- Картки напрямів діяльності --- */
+.activity-list .card-mist {
+    margin-bottom: 0;
+}
 /* --- Дати та кнопки подій --- */
 .event-date {
     font-family: var(--font-accent);
@@ -183,6 +190,9 @@
 
 .event-actions {
     margin-top: 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 /* --- CTA-банер --- */
@@ -273,6 +283,11 @@ textarea:focus:invalid {
 
 .footer-col a:hover {
     color: var(--c-lavender);
+}
+
+.footer-col p {
+    color: var(--c-mist);
+    margin-bottom: 0.75rem;
 }
 
 .footer-bottom {
