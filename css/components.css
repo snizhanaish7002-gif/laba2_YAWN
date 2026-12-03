@@ -163,6 +163,15 @@
     color: var(--c-navy);
 }
 
+.stats-grid {
+    list-style: none;
+    padding-left: 0;
+}
+
+.stats-grid li {
+    list-style-type: none;
+}
+
 /* --- Дати та кнопки подій --- */
 .event-date {
     font-family: var(--font-accent);
