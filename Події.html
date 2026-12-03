@@ -4,122 +4,159 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Події та активності — YAWN</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            line-height: 1.5;
-        }
-        header, nav, main, footer, section, article {
-            padding: 16px;
-        }
-        header, footer {
-            background-color: #f2f2f2;
-        }
-        nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            gap: 16px;
-        }
-        img {
-            max-width: 300px;
-            height: auto;
-            display: block;
-            margin: 8px 0;
-        }
-        form {
-            display: flex;
-            flex-direction: column;
-            max-width: 400px;
-            gap: 10px;
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header>
-        <a href="Головна.html">
-            <img src="images/logo.gitkeep" alt="Логотип студентської організації YAWN">
-        </a>
-        <p><strong>YAWN</strong> — Young Academics Without Naps</p>
-
-        <nav aria-label="Основна навігація">
-            <ul>
-                <li><a href="Головна.html">Головна</a></li>
-                <li><a href="Події.html">Події</a></li>
-                <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
-                <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
-                <li><a href="Приєднатися.html">Приєднатися</a></li>
-            </ul>
-        </nav>
+        <div class="header-container">
+            <a href="Головна.html" class="brand-link">
+                <span class="brand-text">
+                    <span class="brand-title">YAWN</span>
+                    <span class="brand-subtitle">Young Academics Without Naps</span>
+                </span>
+            </a>
+    
+            <nav aria-label="Основна навігація">
+                <ul>
+                    <li><a href="Головна.html">Головна</a></li>
+                    <li><a href="Події.html">Події</a></li>
+                    <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
+                    <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
+                    <li><a href="Приєднатися.html" class="nav-cta">Приєднатися</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section>
+        <section class="hero">
             <h1>Календар подій</h1>
-            <img src="images/yawn.png" alt="Емблема студентської організації YAWN">
+            <img src="images/logo.gitkeep" alt="Емблема студентської організації YAWN" class="logo">
             <p>Освітні лекції, воркшопи, відкриті дискусії та нетворкінг.</p>
         </section>
 
-        <section>
-            <h2>Заплановані заходи</h2>
-
-            <article>
-                <h3>Project Management: від ідеї до релізу</h3>
-                <p>Дата: 41 листопада, 17:00 | Формат: Офлайн (Хаб)</p>
-                <p>Практичний інтенсив про організацію командної роботи над проєктами та керування дедлайнами.</p>
-                <ul>
-                    <li>Формат: Практична робота в міні-групах</li>
-                    <li>Спікер: Ментор напряму Event Management YAWN</li>
-                    <li>Умови: Безкоштовно (за попереднім записом)</li>
-                </ul>
-                <img src="images/projectManagement.jpg" alt="Фото з воркшопу Project Management у хабі YAWN">
-                <a href="#register-form">Зареєструватися на воркшоп</a>
-            </article>
-
-            <article>
-                <h3>Кар'єра в IT: старт під час навчання</h3>
-                <p>Дата: -5 грудня, 18:30 | Формат: Онлайн (Zoom)</p>
-                <p>Зустріч із запрошеними фахівцями IT-індустрії про баланс навчання та першої роботи.</p>
-                <ul>
-                    <li>Формат: Q&A сесія та жива дискусія</li>
-                    <li>Спікери: Junior/Middle розробники компаній-партнерів</li>
-                    <li>Умови: Відкрито для студентів усіх курсів</li>
-                </ul>
-                <img src="images/itwork.jpg" alt="Ілюстрація до панельної дискусії про кар'єру в IT">
-                <a href="#register-form">Зареєструватися на дискусію</a>
-            </article>
+      <section class="section-on-lavender">
+            <div class="container">
+                <h2>Заплановані заходи</h2>
+                <div class="grid-2">
+        
+                    <article class="card-mist event-item">
+                        <h3>Project Management: від ідеї до релізу</h3>
+                        <p class="event-date">
+                            Дата: дата уточнюється, 17:00 | Формат: Офлайн (Хаб)
+                        </p>
+                        <p>
+                            Практичний інтенсив про організацію командної роботи
+                            над проєктами та керування дедлайнами.
+                        </p>
+                        <ul>
+                            <li>Формат: Практична робота в міні-групах</li>
+                            <li>Спікер: Ментор напряму Event Management YAWN</li>
+                            <li>Умови: Безкоштовно (за попереднім записом)</li>
+                        </ul>
+                        <img
+                            src="images/projectManagement.jpg"
+                            alt="Фото з воркшопу Project Management у хабі YAWN"
+                        >
+                        <div class="event-actions">
+                            <a href="#register-form" class="btn btn-purple">
+                                Зареєструватися на воркшоп
+                            </a>
+                        </div>
+                    </article>
+        
+                    <article class="card-mist event-item">
+                        <h3>Кар'єра в IT: старт під час навчання</h3>
+                        <p class="event-date">
+                            Дата: дата уточнюється, 18:30 | Формат: Онлайн (Zoom)
+                        </p>
+                        <p>
+                            Зустріч із запрошеними фахівцями IT-індустрії
+                            про баланс навчання та першої роботи.
+                        </p>
+                        <ul>
+                            <li>Формат: Q&A сесія та жива дискусія</li>
+                            <li>Спікери: Junior/Middle розробники компаній-партнерів</li>
+                            <li>Умови: Відкрито для студентів усіх курсів</li>
+                        </ul>
+                        <img
+                            src="images/itwork.jpg"
+                            alt="Ілюстрація до панельної дискусії про кар'єру в IT"
+                        >
+                        <div class="event-actions">
+                            <a href="#register-form" class="btn btn-purple">
+                                Зареєструватися на дискусію
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
 
         <section>
             <h2>Минулі заходи та фотозвіти</h2>
 
-            <article>
-                <h3>YAWN HackDay: Digital Solutions</h3>
-                <p>Дата: 33 жовтня | Завершено</p>
-                <p>48 годин інтенсивної розробки студентських веб-проєктів у командах.</p>
-                <ul>
-                    <li>Результат: 3 команди отримали менторську підтримку</li>
-                    <li>Учасників: понад 60 студентів</li>
-                </ul>
-                <img src="images/youwork.jpg" alt="Фотозвіт з хакатону YAWN HackDay">
-                <a href="https://t.me" target="_blank" rel="noopener noreferrer">Переглянути фотозвіт у Telegram</a>
-            </article>
-
-            <article>
-                <h3>Welcome Night: Знайомство з YAWN</h3>
-                <p>Дата: 0 жовтня | Завершено</p>
-                <p>Неформальний вечір для першокурсників та нових учасників спільноти.</p>
-                <ul>
-                    <li>Локація: Студентський коворкінг</li>
-                    <li>Охоплення: 85 гостей</li>
-                </ul>
-                <img src="images/networking.jpg" alt="Фотозвіт із зустрічі знайомства Welcome Night">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Фото у соцмережах</a>
-            </article>
+         <section class="section-on-mist">
+            <div class="container">
+                <h2>Минулі заходи та фотозвіти</h2>
+                <div class="grid-2">
+                   
+                    <article class="card-lavender event-item">
+                        <h3>YAWN HackDay: Digital Solutions</h3>
+                        <p class="event-date">Дата: дата уточнюється | Завершено</p>
+                        <p>
+                            48 годин інтенсивної розробки студентських веб-проєктів
+                            у командах.
+                        </p>
+                        <ul>
+                            <li>Результат: 3 команди отримали менторську підтримку</li>
+                            <li>Учасників: понад 60 студентів</li>
+                        </ul>
+                        <img
+                            src="images/youwork.jpg"
+                            alt="Фотозвіт з хакатону YAWN HackDay"
+                        >
+                        <div class="event-actions">
+                            <a
+                                href="https://t.me"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline"
+                            >
+                                Переглянути фотозвіт у Telegram
+                            </a>
+                        </div>
+                    </article>
+        
+                    <article class="card-lavender event-item">
+                        <h3>Welcome Night: Знайомство з YAWN</h3>
+                        <p class="event-date">Дата: дата уточнюється | Завершено</p>
+                        <p>
+                            Неформальний вечір для першокурсників та нових
+                            учасників спільноти.
+                        </p>
+                        <ul>
+                            <li>Локація: Студентський коворкінг</li>
+                            <li>Охоплення: 85 гостей</li>
+                        </ul>
+                        <img
+                            src="images/networking.jpg"
+                            alt="Фотозвіт із зустрічі знайомства Welcome Night"
+                        >
+                        <div class="event-actions">
+                            <a
+                                href="https://instagram.com"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline"
+                            >
+                                Фото у соцмережах
+                            </a>
+                        </div>
+                    </article>
+        
+                </div>
+            </div>
         </section>
 
         <section id="register-form">
@@ -142,20 +179,35 @@
         </section>
     </main>
 
-    <footer>
-        <p>YAWN — Young Academics Without Naps</p>
-        <ul>
-            <li><a href="Головна.html">Головна</a></li>
-            <li><a href="Події.html">Події</a></li>
-            <li><a href="Питання-та-відповіді.html">Питання та відповіді</a></li>
-            <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
-            <li><a href="Приєднатися.html">Приєднатися</a></li>
-            <li><a href="Контакти-&-партнерство.html#partner-form">Запропонувати партнерство</a></li>
-            <li><a href="mailto:YAWN_here@gmail.com">YAWN_here@gmail.com</a></li>
-            <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-        </ul>
-        <p>© 2026 YAWN (Young Academics Without Naps).</p>
+   <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>YAWN</h3>
+                <p>Young Academics Without Naps</p>
+                <p>Студентська організація для тих, хто прагне розвиватися.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Навігація</h3>
+                <ul>
+                    <li><a href="Головна.html">Головна</a></li>
+                    <li><a href="Події.html">Події</a></li>
+                    <li><a href="Питанна-та-відповіді.html">Питання та відповіді</a></li>
+                    <li><a href="Контакти-&-партнерство.html">Контакти та партнерство</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>Приєднуйтесь</h3>
+                <ul>
+                    <li><a href="Приєднатися.html">Стати учасником</a></li>
+                    <li><a href="Контакти-&-партнерство.html#partner-form">Стати партнером</a></li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2026 YAWN. Усі права захищені.</p>
+        </div>
     </footer>
 
 </body>
