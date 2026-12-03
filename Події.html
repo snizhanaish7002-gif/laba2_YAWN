@@ -159,23 +159,34 @@
             </div>
         </section>
 
-        <section id="register-form">
-            <h2>Реєстрація на подію</h2>
-            <form action="#" method="post">
-                <label for="fullname">Ім'я та прізвище</label>
-                <input type="text" id="fullname" name="fullname" required>
-
-                <label for="email">Електронна пошта</label>
-                <input type="email" id="email" name="email" required>
-
-                <label for="event">Оберіть подію</label>
-                <select id="event" name="event">
-                    <option value="pm">Project Management: від ідеї до релізу</option>
-                    <option value="it">Кар'єра в IT: старт під час навчання</option>
-                </select>
-
-                <button type="submit">Надіслати заявку</button>
-            </form>
+        <section class="section-on-lavender" id="register-form">
+            <div class="container">
+                <h2>Реєстрація на подію</h2>
+        
+                <div class="card-mist">
+                    <form action="#" method="post">
+                        <label for="fullname">Ім'я та прізвище</label>
+                        <input type="text" id="fullname" name="fullname"
+                               placeholder="Введіть ім'я та прізвище"
+                               required minlength="2" maxlength="100">
+        
+                        <label for="email">Електронна пошта</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="example@email.com" required>
+        
+                        <label for="event">Оберіть подію</label>
+                        <select id="event" name="event" required>
+                            <option value="" disabled selected>Оберіть подію</option>
+                            <option value="pm">Project Management: від ідеї до релізу</option>
+                            <option value="it">Кар'єра в IT: старт під час навчання</option>
+                        </select>
+        
+                        <button type="submit" class="btn btn-purple">
+                            Надіслати заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
         </section>
     </main>
 
