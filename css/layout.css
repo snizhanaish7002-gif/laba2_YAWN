@@ -309,3 +309,178 @@ footer {
     grid-template-columns: 1fr;
     }
 }
+
+
+
+
+
+
+
+
+/* ==================================================================================================*/
+/*Елементи, додані через JS*/
+#dynamic-main-note {
+    text-align: center;
+    margin: 16px 0;
+    font-weight: 500;
+}
+
+.current-date {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.accordion-toggle {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.accordion-content {
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background-color: rgba(82, 21, 78, 0.08);
+}
+
+/*Підсвітка навігації при наведенні миші через JS-клас*/
+header nav a.nav-hover-js,
+footer nav a.nav-hover-js {
+    color: #ffffff;
+    background-color: #52154E;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+	
+	
+	
+}
+/*Темна тема*/
+body.dark-theme {
+    --dark-teal: #083D42;       /* Темно-бірюзовий */
+    --midnight-violet: #2F0B2D; /* Опівнічна фіалка */
+
+    background-color: var(--c-navy);
+    color: var(--c-mist);
+}
+
+/* Header */
+body.dark-theme header {
+    background-color: var(--midnight-violet);
+    border-bottom-color: var(--dark-teal);
+}
+
+body.dark-theme .brand-link,
+body.dark-theme .brand-title,
+body.dark-theme .brand-subtitle,
+body.dark-theme nav a {
+    color: var(--c-lavender);
+}
+
+body.dark-theme nav a:hover,
+body.dark-theme nav a.active,
+body.dark-theme nav a.nav-hover-js {
+    color: var(--c-mist);
+}
+
+body.dark-theme .nav-cta {
+    background-color: var(--dark-teal);
+    color: var(--c-mist) !important;
+}
+
+/* Кнопки у темній темі, зокрема без фону (.btn-outline) */
+body.dark-theme .btn-outline {
+    background-color: transparent;
+    color: var(--c-lavender);
+    border-color: var(--c-lavender);
+}
+
+body.dark-theme .btn-outline:hover {
+    background-color: rgba(234, 216, 242, 0.12);
+    color: var(--c-mist);
+    border-color: var(--c-mist);
+}
+
+/* Hero */
+body.dark-theme .hero h1 {
+    color: var(--c-lavender);
+}
+
+body.dark-theme .hero p {
+    color: var(--c-mist);
+}
+
+/* Секції та картки на базі mist: фон --dark-teal, текст --c-mist */
+body.dark-theme .section-on-mist,
+body.dark-theme .cta-banner,
+body.dark-theme .card-mist {
+    background-color: var(--dark-teal);
+    color: var(--c-mist);
+}
+
+body.dark-theme .section-on-mist h2,
+body.dark-theme .section-on-mist h3,
+body.dark-theme .section-on-mist p,
+body.dark-theme .cta-banner h3,
+body.dark-theme .cta-banner p,
+body.dark-theme .card-mist h3,
+body.dark-theme .card-mist p {
+    color: var(--c-mist);
+}
+
+body.dark-theme .cta-banner {
+    border-color: var(--c-lavender);
+}
+
+/* Секції та картки на базі lavender: фон --midnight-violet, текст --c-lavender */
+body.dark-theme .section-on-lavender,
+body.dark-theme .card-lavender {
+    background-color: var(--midnight-violet);
+    color: var(--c-lavender);
+}
+
+body.dark-theme .section-on-lavender {
+    border-top-color: var(--dark-teal);
+    border-bottom-color: var(--dark-teal);
+}
+
+body.dark-theme .section-on-lavender h2,
+body.dark-theme .section-on-lavender h3,
+body.dark-theme .section-on-lavender p,
+body.dark-theme .card-lavender h3,
+body.dark-theme .card-lavender p {
+    color: var(--c-lavender);
+}
+
+/* Картки статистики*/
+body.dark-theme .stat-card {
+    background-color: #FFFFFF;
+    border-color: var(--c-lavender);
+}
+
+body.dark-theme .stat-number {
+    color: var(--c-purple);
+}
+
+body.dark-theme .stat-label {
+    color: var(--c-navy);
+}
+
+/* Форми: світлі підписи (label) */
+body.dark-theme label {
+    color: var(--c-mist);
+}
+
+/* Footer */
+body.dark-theme footer {
+    background-color: var(--c-navy);
+    color: var(--c-mist);
+    border-top: 1px solid var(--dark-teal);
+}
+
+
+/*Текст, доданий через JavaScript*/
+body.dark-theme #dynamic-main-note,
+body.dark-theme .accordion-content,
+body.dark-theme .current-date {
+    color: var(--c-mist);
+}
