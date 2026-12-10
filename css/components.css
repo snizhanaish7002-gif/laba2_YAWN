@@ -301,3 +301,26 @@ textarea:focus:invalid {
     font-size: 0.85rem;
     opacity: 0.8;
 }
+
+/* Помилки валідації форм */
+.js-invalid {
+    border: 2px solid #d93025 !important;
+}
+
+.js-error {
+    display: block;
+    color: #d93025;
+    font-size: 0.875rem;
+    margin-top: -0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Повідомлення про успішне надсилання */
+.js-success {
+    color: #0d5c63;
+    background-color: #effaf9;
+    border: 1px solid #0d5c63;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+}
