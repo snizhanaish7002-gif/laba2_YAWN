@@ -80,13 +80,17 @@ document.addEventListener("DOMContentLoaded", () => {
     function updateLogoImages() {
         const isDark = document.body.classList.contains("dark-theme");
 
-        const logos = document.querySelectorAll(".theme-logo");
+        // Знаходимо логотипи за наявними класами
+        const logos = document.querySelectorAll(".logo, .brand-logo");
 
         logos.forEach(function (logo) {
-            if (isDark) {
-                logo.src = logo.dataset.darkSrc;
-            } else {
-                logo.src = logo.dataset.lightSrc;
+            const lightSrc = logo.dataset.lightSrc;
+            const darkSrc = logo.dataset.darkSrc;
+
+            if (isDark && darkSrc) {
+                logo.src = darkSrc;
+            } else if (!isDark && lightSrc) {
+                logo.src = lightSrc;
             }
         });
     }
